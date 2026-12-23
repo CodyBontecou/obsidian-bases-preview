@@ -91,6 +91,10 @@ obsidian-bases-preview/
 
 This plugin was built in response to a request by u/tashmoo and u/DeliriumTrigger in [this Reddit thread](https://www.reddit.com/r/ObsidianMD/comments/1r8vw0w/anyone_have_a_plugin_request/) — inline note previews in Bases table rows with quick-add.
 
+## Support Bases Preview
+
+Bases Preview is open source. If it's useful to you, you can support its development through [GitHub Sponsors](https://github.com/sponsors/CodyBontecou) or [Ko-fi](https://ko-fi.com/codybontecou).
+
 ## License
 
 MIT
