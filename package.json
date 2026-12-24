@@ -1,6 +1,6 @@
 {
   "name": "obsidian-bases-preview",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "Show inline note content previews inside Obsidian Bases table rows, plus a quick-add button for new notes.",
   "main": "main.js",
   "scripts": {
